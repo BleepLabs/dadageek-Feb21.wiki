@@ -6,48 +6,47 @@ To download the code for the day click the green code button on the right. It wi
 
 
 ### Making Synths with Arduino
-Fridays 6-9 pm CST starting August 7th 2020
+Mondays 6-9 pm CST starting Feb 1st 2021
 Instructed by John-Michael Reed drbleep@bleeplabs.com
 
 All class info, code & instructions will be posted in this github repository. 
-Zoom recordings will be sent to you via email 
-
-Over the course of this class we’ll learn how to code in the Arduino environment with the goal of creating our own sound making device. The focus will be on getting a person who is totally new to code and DIY hardware up and running fast. 
-All circuits can be built on a breadboard so no soldering is necessary. 
+Zoom recordings will be sent to you via email as this page is public
 
 ### Tentative schedule:
 
-Class #1 - Aug 7  
-What is a circuit?  
-Breadboard basics  
+Class #1
 What is Arduino?   
-Uploading your first sketch  
-  
-2 - Aug 14  
-Simple audio code  
+Hardware basics
 Arduino syntax and functions  
+Code basics
   
-3 - Aug 21  
+2 
+Bleep Base Basics
+Your first code
+  
+3 
 Synthesizer basics  
 The Audio library  
+
+4 
+More synthesizer basics  
+More audio library functions  
   
-4 - Aug 28  
+5 
 Making music  
-Making your own synth  
+Arrays
   
-5 - Sept 4   
+6 
 Changing sound. Effects and modulation  
 Using sensors   
 Control and MIDI   
-Class project work  
   
-6 - Sept 11  
+7 
 Advanced synths and effects. Modular, granular, sampling and more  
-Making your own hardware device  
 Class project work  
-  
-7 - Sept 18  
-More on hardware   
+
+8 
+Putting it all together
 Class project work  
   
   
