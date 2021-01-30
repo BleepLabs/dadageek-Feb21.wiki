@@ -15,7 +15,7 @@ Zoom recordings will be sent to you via email as this page is public
 ## Tentative schedule:
 
 ### Class #1  
-Notes   
+[Notes](https://github.com/BleepLabs/dadageek-Feb21/wiki/Class-1-notes)  
 What is Arduino?     
 Hardware basics  
 Arduino syntax and functions    
