@@ -22,7 +22,7 @@ Arduino syntax and functions
 Code basics  
     
 ### 2     
-Bleep Base Basics   
+Bleep Base hardware  
 Your first code   
    
 ### 3   
