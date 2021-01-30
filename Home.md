@@ -14,41 +14,41 @@ Zoom recordings will be sent to you via email as this page is public
 
 ## Tentative schedule:
 
-###Class #1  
+### Class #1  
 Notes   
 What is Arduino?     
 Hardware basics  
 Arduino syntax and functions    
 Code basics  
     
-###2     
+### 2     
 Bleep Base Basics   
 Your first code   
    
-###3   
+### 3   
 Synthesizer basics   
 The Audio library   
   
-###4   
+### 4   
 More synthesizer basics    
 More audio library functions    
     
-###5  
+### 5  
 Making music   
 Arrays   
     
-###6   
+### 6   
 Changing sound. Effects and modulation    
 Using sensors     
 Control and MIDI     
     
-###7   
+### 7   
 Advanced synths and effects. Modular, granular, sampling and more  
 Class project work  
    
-###8      
+### 8      
 Putting it all together   
 Class project work    
   
-###Online Exhibition - TBA  
+### Online Exhibition - TBA  
 
