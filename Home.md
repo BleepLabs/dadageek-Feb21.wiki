@@ -7,7 +7,7 @@ Zoom recordings will be sent to you via email as this page is public
 
 ### Class #1  
 [Notes](https://github.com/BleepLabs/dadageek-Feb21/wiki/Class-1-notes)  
-[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-Feb21/tree/main/Class%201)  
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-Feb21/tree/main/Class-1)  
 What is Arduino?     
 Hardware basics  
 Arduino syntax and functions    
