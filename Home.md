@@ -1,21 +1,13 @@
 ## Using GitHub
 All class info, code, and instructions will be posted in this GitHub repository.   
-The wiki that you are looking at right now will be for notes.  
-The code examples for the class can be accessed by clicking `<> Code` in the top left. 
-To download the code for the day click the green code button on the right. It will download a zip everything. You'll end up with some redundant folders  but it's the easiest way to do it. 
-
-
-## Making Synths with Arduino
-Mondays 6-9 pm CST starting Feb 1st 2021
-Instructed by John-Michael Reed drbleep@bleeplabs.com
-
-All class info, code & instructions will be posted in this GitHub repository. 
-Zoom recordings will be sent to you via email as this page is public
-
+The code examples for the class can be accessed by clicking `<> Code` in the top left but the easiest way to download them is the with the links below under each class. I'll add cone during the class but those links will always download everything that's currently in that classes' code folder. 
+Zoom recordings will be sent to you via email as this page is public  
+  
 ## Tentative schedule:
 
 ### Class #1  
 [Notes](https://github.com/BleepLabs/dadageek-Feb21/wiki/Class-1-notes)  
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-Feb21/tree/main/Class%201)  
 What is Arduino?     
 Hardware basics  
 Arduino syntax and functions    
