@@ -10,7 +10,7 @@ The [Teensy device](https://www.pjrc.com/store/teensy40.html) we use is based on
 ![](https://raw.githubusercontent.com/BleepLabs/dadageek-Feb21/main/docs/uno-and-teensy.png)  
 A Teensy 3.2 and an Arduino UNO   
    
-## Ok but what IS it??? 
+### Ok but what IS it??? 
 
 Arduino hardware can run code like any other microcontroller but it differs form a device like a PC or phone.  
 With a laptop for example you communicate with the device though the keyboard or a USB mouse and get info though the screen. But that’s kind of the extent of interacting with it without adding on more hardware.   
@@ -31,8 +31,8 @@ The code takes this number, modifies it to go to a different range and uses this
 When we code we're making logical comparisons and manipulating variables to get a desired output based on a certain input. That's pretty much it! Thought this course you'll be using these same basic tool to make much more complex devices.    
    
 ***
-
-**Voltage** can be used to power things but it’s also data.   
+### Voltage?  
+Voltage can be used to power things but it’s also data.   
 Power (Watts) = Voltage * Current (Amps)  
    
 There is very little current going between the pot and the Teensy. We can just think of it as analog data.  
@@ -42,10 +42,12 @@ The Teensy is powered via USB and turns it into the 3.3V it needs. Don’t conne
 Audio is changing voltage. The headphone jack you’ll have is just enough wattage for headphones but couldn’t move a speaker.    
    
 ***
+### Analog?   
+A digital device an have analog inputs and outputs.  
+Analog means that there is information between two points. We can keep zooming in and find more info.        
+Digital can only be on or off. There's nothing between 0 and 1 but there is also no ambiguity.    
+The teensy or a phone are digital devices in that deep down all it are millions or billions of transistors that can either be on or off. But if you have 8 transistors you can count to 255. More on bits and bytes and digital vs analog thoughts later.  
    
-**Analog **means that there is information between two points. We can keep zooming in and find more info.        
-Digital can only be on or off. There's nothing between 0 and 1 but there is also no ambiguity.      
-  
 An analog pin can read voltage between 0 and 3.3V at a resolution of 12 bits, 0-4095.   
 A digital pin can read if something is high or low, that is it's over or under a certain threshold, or output 0 or 3.3V.   
    
