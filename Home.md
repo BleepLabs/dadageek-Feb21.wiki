@@ -12,6 +12,8 @@ What is Arduino?
 Hardware basics  
 Arduino syntax and functions    
 Code basics  
+"Homework" [Install Arduino](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Arduino-software-first-steps)
+
     
 ### 2     
 Bleep Base hardware  
