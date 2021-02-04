@@ -2,7 +2,7 @@ The Bleep Base is an simple device I made for this course. He's an overview of h
 ![](https://raw.githubusercontent.com/BleepLabs/dadageek-Feb21/main/docs/bleepbase_overhead.png)  
   
 ## Control Quick Start  
-The Bleep Base quick start sketch show how to use all of these examples. 
+The [Bleep Base controls quick start code](https://github.com/BleepLabs/dadageek-Feb21/blob/main/Class-2/bleep_base_controls_quick_start/bleep_base_controls_quick_start.ino) shows how to use all of these examples. 
  
 ### Potentiometers  
 To read a pot use `potRead(POT NUMBER)` it returns a number from 0.0 on the left side to 1.0 when turned to the first. That means you need to use a floating point variable to store the value it returns.  
