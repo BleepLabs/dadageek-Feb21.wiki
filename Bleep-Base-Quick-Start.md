@@ -1,5 +1,6 @@
 The Bleep Base is an simple device I made for this course. He's an overview of how to use it's features.  
 ![](https://raw.githubusercontent.com/BleepLabs/dadageek-Feb21/main/docs/bleepbase_overhead.png)  
+_This one is my prototype and has some issues but the controls are all the same_
   
 ## Control Quick Start  
 The [Bleep Base controls quick start code](https://github.com/BleepLabs/dadageek-Feb21/blob/main/Class-2/bleep_base_controls_quick_start/bleep_base_controls_quick_start.ino) shows how to use all of these examples. 
