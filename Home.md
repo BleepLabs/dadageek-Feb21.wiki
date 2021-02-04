@@ -16,12 +16,14 @@ Code basics
 
     
 ### 2     
-Bleep Base hardware  
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-Feb21/tree/main/Class-2)  
+[Bleep Base controls](https://github.com/BleepLabs/dadageek-Feb21/wiki/Bleep-Base-Quick-Start)   
+[The Audio library](https://github.com/BleepLabs/dadageek-Feb21/wiki/The-Teensy-Audio-Library)   
 Your first code   
    
 ### 3   
 Synthesizer basics   
-The Audio library   
+Audio library functions   
   
 ### 4   
 More synthesizer basics    
