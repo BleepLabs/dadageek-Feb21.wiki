@@ -42,3 +42,8 @@ The Bleep Base can be powered with a 9V, 2.1mm, center positive DC adapter. This
 
 ### Audio  
 See this page.    
+
+### Why?  
+Why can't you just use analog read or write?  
+The Teensy, or any Arduino device, only has so many pins. The Teeny 4.0 we're using has 24 pins. 9 of them are used for the audio adapter and 4 are used for the SD card and external flash memory. MIDI takes 2 so we're left with 10, not enough for 8 buttons and 8 pots BUT we can [multiplex](https://github.com/BleepLabs/Dadageek-August20/wiki/Multiplexers-and-shift-registers) them.   
+We'll get into the hardware and what all the "bleep_base.h" functions are doing later on.   
