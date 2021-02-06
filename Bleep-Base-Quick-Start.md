@@ -41,9 +41,12 @@ I'll have a full explanation on how to use the DIN and USB MIDI later on but all
 The Bleep Base can be powered with a 9V, 2.1mm, center positive DC adapter. This is the same type used by Boss style guitar pedals.  
 
 ### Audio  
-See this page.    
+See [this page](https://github.com/BleepLabs/dadageek-Feb21/wiki/The-Teensy-Audio-Library).    
 
 ### Why?  
 Why can't you just use analog read or write?  
 The Teensy, or any Arduino device, only has so many pins. The Teeny 4.0 we're using has 24 pins. 9 of them are used for the audio adapter and 4 are used for the SD card and external flash memory. MIDI takes 2 so we're left with 10, not enough for 8 buttons and 8 pots BUT we can [multiplex](https://github.com/BleepLabs/Dadageek-August20/wiki/Multiplexers-and-shift-registers) them.   
 We'll get into the hardware and what all the "bleep_base.h" functions are doing later on.   
+  
+### Header   
+There's a header on the right hand side that can be used to directly connect to the remaining available pins of the Teensy, the MUX select, and the I2C pins.   
