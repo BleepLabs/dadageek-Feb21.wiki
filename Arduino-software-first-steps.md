@@ -5,13 +5,8 @@ Don’t use the win 10 app store version, just download the installer.
 For OSX use the "installer" if you can. If you get the "software" that's fine but we have had a few issues with it.
 1. Install the Arduino IDE first, then Teensyduino.
 1. Plug your teensy up to your computer with the USB cable. The device has a tiny led in the top right corner that will blink every second. Your computer might also install some things which is fine. 
-1. In Arduino go to the tools menu. Under Board select “Teensy 3.2 / 3.1” 
-Under port select whichever one says “Teensy 3.2” under “Teensy ports”. The port number on yours will be different and will change based on the USB port you're using. It will show also up differently on different systems.  
-   * PC:\
-![PC port selection](https://github.com/BleepLabs/Dadageek-August20/blob/master/images/pc-port-selection.png?raw=true)
-
-   * OSX: \
-![OSX port selection](https://github.com/BleepLabs/Dadageek-August20/blob/master/images/osx-port-selection.png?raw=true)
+1. In Arduino go to the tools menu. Under Board select “Teensy 4.0” 
+Under port select whichever one says “Teensy 4.0” under “Teensy ports”. The port number on yours will be different and will change based on the USB port you're using. It will show also up differently on different systems.  
 
 1. Open File>Examples>01.Basics>Blink 
 This file might already be open but some systems start with a blank sketch. 
