@@ -22,6 +22,7 @@ Your first code
 Homework - Use the "[Ground floor code](https://github.com/BleepLabs/dadageek-Feb21/blob/main/Class-2/ground_floor_code/ground_floor_code.ino)" to write your own code that uses the buttons, knobs, and LEDs. Download all the class 2 code [here](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-Feb21/tree/main/Class-2).   
    
 ### 3   
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-Feb21/tree/main/Class-3)   
 [The Audio library](https://github.com/BleepLabs/dadageek-Feb21/wiki/The-Teensy-Audio-Library)   
   
 ### 4   
