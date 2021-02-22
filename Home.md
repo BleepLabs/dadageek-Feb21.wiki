@@ -23,7 +23,7 @@ Homework - Use the "[Ground floor code](https://github.com/BleepLabs/dadageek-Fe
    
 ### 3   
 [Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-Feb21/tree/main/Class-3)   
-[The Audio library](https://github.com/BleepLabs/dadageek-Feb21/wiki/The-Teensy-Audio-Library)   
+Notes - [The Teensy Audio library](https://github.com/BleepLabs/dadageek-Feb21/wiki/The-Teensy-Audio-Library)   
   
 ### 4   
 Synthesizer basics
