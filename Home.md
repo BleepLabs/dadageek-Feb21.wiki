@@ -26,8 +26,9 @@ Homework - Use the "[Ground floor code](https://github.com/BleepLabs/dadageek-Fe
 Notes - [The Teensy Audio library](https://github.com/BleepLabs/dadageek-Feb21/wiki/The-Teensy-Audio-Library)   
   
 ### 4   
-Synthesizer basics
+Synthesizer basics  
 More audio library functions    
+
     
 ### 5  
 Making music   
