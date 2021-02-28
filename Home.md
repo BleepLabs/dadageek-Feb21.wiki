@@ -27,9 +27,9 @@ Notes - [The Teensy Audio library](https://github.com/BleepLabs/dadageek-Feb21/w
   
 ### 4   
 [Synthesizer basics](https://github.com/BleepLabs/dadageek-Feb21/wiki/Synthesis-basics)  
-Code - We'll be making it all in class today so nothing new to download.
-Making music with arrays  
-More audio library functions    
+Code - We'll be making it all in class today so nothing new to download.  
+Making music with arrays   
+More audio library functions     
     
 ### 5  
 Making noise   
