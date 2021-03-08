@@ -32,6 +32,8 @@ Making music with arrays
 More audio library functions     
     
 ### 5  
+No new code to start. I'll add it after class.  
+Sequencing
 Making noise   
     
 ### 6   
