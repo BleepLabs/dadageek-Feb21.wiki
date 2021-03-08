@@ -33,7 +33,7 @@ More audio library functions
     
 ### 5  
 No new code to start. I'll add it after class.  
-Sequencing
+Sequencing  
 Making noise   
     
 ### 6   
