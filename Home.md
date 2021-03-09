@@ -32,7 +32,7 @@ Making music with arrays
 More audio library functions     
     
 ### 5  
-No new code to start. I'll add it after class.  
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-Feb21/tree/main/Class-5)     
 Sequencing  
 Making noise   
     
