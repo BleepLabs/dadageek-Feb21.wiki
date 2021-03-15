@@ -37,12 +37,13 @@ Sequencing
 Making noise   
     
 ### 6   
+Code will be done in class today as we have been but we'll start by reviewing [Class 5 - 6](https://github.com/BleepLabs/dadageek-Feb21/tree/main/Class-5/class_5_-_melody6_with_leds)  
 Changing sound. Effects and modulation    
 Using sensors     
-Control and MIDI     
     
 ### 7   
 Advanced synths and effects. Modular, granular, sampling and more  
+MIDI    
 Class project work  
    
 ### 8      
