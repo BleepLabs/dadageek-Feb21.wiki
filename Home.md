@@ -37,7 +37,7 @@ Sequencing
 Making noise   
     
 ### 6   
-Code will be done in class today as we have been but we'll start by reviewing [Class 5 - 6](https://github.com/BleepLabs/dadageek-Feb21/tree/main/Class-5/class_5_-_melody6_with_leds)  
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-Feb21/tree/main/Class-6)     
 Changing sound. Effects and modulation    
 Using sensors     
     
