@@ -8,10 +8,12 @@ Lets say we want to sample some audio. Audio is sampled at 44.1Khz by default. E
 Cool! But it would go away once the power was turned off.  
 So we can use external serial flash. This is the chip installed on the bottom of the Teensy.  
 
-This code is an example of how to sample with the Bleep base.   
+[This code](https://github.com/BleepLabs/dadageek-Feb21/tree/main/Class-7/serial_flash_sampler_bleep_base) is an example of how to sample with the Bleep base.   
 [This](https://www.mouser.com/ProductDetail/Winbond/W25Q128JVSIQ-TR?qs=%2Fha2pyFadug2TUVEhbfM5KgZ8P1%252BvsVof3yBZh8KkRNeKbu4RZ%2FjMQexLBohtVeA) is the chip installed on the base. It can hold 128 Megabits which is 16 Megabytes.    
 Flash can be read from very quickly but takes time to write to as you need to erase what's there before writing. Flash cards and SSDs do this but it's automatic. Of course we have to do everything ourselves.  
   
+![](https://raw.githubusercontent.com/BleepLabs/dadageek-Feb21/main/docs/flashchip.jpg)       
+
 The samples are stored in banks on the flash chip to make it simple, all of the same calculated size. This is `sfblocks` in the code.  
 A bank must be erased before data can be put in it. This takes about 500 millis per block. Once a sample is recorded it's length and starting location are stored in EEPROM.  
 On startup, the Teensy checks this memory and remembers the starts and lengths of all the samples.  
