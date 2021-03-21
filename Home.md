@@ -42,14 +42,14 @@ Changing sound. Effects and modulation
 Using sensors     
     
 ### 7   
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-Feb21/tree/main/Class-7)     
 [LED info](https://github.com/BleepLabs/dadageek-Feb21/wiki/Using-LEDs-on-the-Bleep-Base)  
-Advanced synths and effects. Modular, granular, sampling and more  
-MIDI    
-Class project work  
+Sampling, MIDI, more effects.
+Mapping, exponential vs linear.
+
    
 ### 8      
 Putting it all together   
-Class project work    
   
 ### Online Exhibition - TBA  
 
