@@ -44,8 +44,8 @@ Using sensors
 ### 7   
 [Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-Feb21/tree/main/Class-7)     
 [LED info](https://github.com/BleepLabs/dadageek-Feb21/wiki/Using-LEDs-on-the-Bleep-Base)  
-Sampling, MIDI, more effects.
-Mapping, exponential vs linear.
+Sampling, MIDI, more effects  
+Mapping, exponential vs linear  
 
    
 ### 8      
