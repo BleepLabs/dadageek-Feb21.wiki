@@ -42,6 +42,7 @@ Changing sound. Effects and modulation
 Using sensors     
     
 ### 7   
+[LED info](https://github.com/BleepLabs/dadageek-Feb21/wiki/Using-LEDs-on-the-Bleep-Base)  
 Advanced synths and effects. Modular, granular, sampling and more  
 MIDI    
 Class project work  
