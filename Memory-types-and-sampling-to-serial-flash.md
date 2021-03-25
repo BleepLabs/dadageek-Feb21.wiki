@@ -1,8 +1,8 @@
 The Teensy 4 has two main types of memory flash, aka program space, and RAM.  
 There are 1984kB of flash and 1024kB of RAM.  
 **Program space** cannot be changed by the code, it is written once when uploading then stays. It is non-volatile meaning that it stays there when the Teensy is unpowered.  
-**RAM **is where all the variables are held. It is volatile.  
-There's also 1080 bytes of **EEPROM**, a special type of memory in the Teensy that persists after the Power is turned off.
+**RAM** is where all the variables are held. It is volatile.  
+There's also 1080 bytes of **[EEPROM](https://www.pjrc.com/teensy/td_libs_EEPROM.html)**, a special type of memory in the Teensy that persists after the Power is turned off.
   
 Lets say we want to sample some audio. Audio is sampled at 44.1Khz by default. Each sample needs an integer, 2 bytes. Stero would then need 4 bytes, 44100 times a second.  If we were to use RAM we could store 1024/(44.1*2) = 11.6 seconds of mono audio.  
 Cool! But it would go away once the power was turned off.  
