@@ -1,7 +1,7 @@
 Here's an explanation of all the header i/o on the right of the Bleep Base.  
   
-![https://raw.githubusercontent.com/BleepLabs/dadageek-Feb21/main/docs/bleep_base_header.jpg]()  
-  
+![](https://raw.githubusercontent.com/BleepLabs/dadageek-Feb21/main/docs/bleep_base_header.jpg)  
+    
 These should not be connected to any of the Teensy pins as it will damage them. They are just to for power out.   
 +9V - Power straight from the battery if one is attached.  
 +5V - Power from either the battery or USB. Can be used as a 5V power input for powering from another Teensy for example. 
